@@ -41,11 +41,7 @@ export function HeroAndProblem({ onGoToDiagnostic, onGoToMethodology }: HeroAndP
           <div className="grid items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Left Copy Column */}
             <div className="flex flex-col justify-center lg:col-span-6">
-              <p className="text-xs font-semibold tracking-wider text-[#1B2E2A]/70 uppercase">
-                CEDUCATY · MASTER CONOCER BUSINESS
-              </p>
-
-              <h1 className="mt-4 text-[clamp(2rem,3.3vw,3.15rem)] leading-[1.14] font-normal tracking-tight text-[#1B2E2A]">
+              <h1 className="text-[clamp(2rem,3.3vw,3.15rem)] leading-[1.14] font-normal tracking-tight text-[#1B2E2A]">
                 <strong className="font-bold">El EC0076 NO LO ES TODO</strong>
                 <span className="font-normal">
                   , solo es el inicio para construir tu propio proyecto empresarial dentro del
@@ -53,21 +49,14 @@ export function HeroAndProblem({ onGoToDiagnostic, onGoToMethodology }: HeroAndP
                 </span>
               </h1>
 
-              <p className="mt-5 max-w-xl text-base leading-relaxed text-[#1B2E2A]/85 sm:text-lg">
-                Desarrolla una ruta empresarial como Evaluador Independiente o Centro de Evaluación,
-                con una metodología estructurada y asistencia de inteligencia artificial.
-              </p>
-
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#1B2E2A]/70 sm:text-base">
-                Desde el diagnóstico inicial hasta la formalización, presencia digital, marketing y
-                captación de clientes. El estándar <strong>EC0076</strong> es tu primer gran paso,
-                aunque no basta por sí solo: te acompañamos a recorrer el camino completo.
-              </p>
-
-              <p className="mt-4 max-w-xl text-sm font-bold leading-snug text-[#1B2E2A] sm:text-base">
-                ¿Prefieres certificarte y avanzar con los que saben o prefieres aventurarte con
-                inexpertos?
-              </p>
+              <div className="mt-6 flex items-center gap-3.5 rounded-xl border-2 border-[#79C42B] bg-[#1B2E2A] px-5 py-4 shadow-sm">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#79C42B] text-[#1B2E2A]">
+                  <Cpu className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <p className="font-display text-base font-extrabold tracking-wide text-[#FFDF00] sm:text-lg">
+                  PROCESO ASISTIDO POR INTELIGENCIA ARTIFICIAL
+                </p>
+              </div>
 
               <div className="mt-7 flex flex-col gap-3">
                 <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
