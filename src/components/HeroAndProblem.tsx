@@ -45,8 +45,12 @@ export function HeroAndProblem({ onGoToDiagnostic, onGoToMethodology }: HeroAndP
                 CEDUCATY · MASTER CONOCER BUSINESS
               </p>
 
-              <h1 className="mt-4 text-[clamp(2.1rem,3.6vw,3.35rem)] leading-[1.1] font-extrabold tracking-tight text-[#1B2E2A]">
-                Construye tu propio proyecto empresarial dentro del Sistema CONOCER
+              <h1 className="mt-4 text-[clamp(2rem,3.3vw,3.15rem)] leading-[1.14] font-normal tracking-tight text-[#1B2E2A]">
+                <strong className="font-bold">El EC0076 NO LO ES TODO</strong>
+                <span className="font-normal">
+                  , solo es el inicio para construir tu propio proyecto empresarial dentro del
+                  Sistema CONOCER
+                </span>
               </h1>
 
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[#1B2E2A]/85 sm:text-lg">
