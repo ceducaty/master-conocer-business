@@ -56,26 +56,46 @@ export function HeroAndProblem({ onGoToDiagnostic, onGoToMethodology }: HeroAndP
 
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#1B2E2A]/70 sm:text-base">
                 Desde el diagnóstico inicial hasta la formalización, presencia digital, marketing y
-                captación de clientes.
+                captación de clientes. El estándar <strong>EC0076</strong> es tu primer gran paso,
+                aunque no basta por sí solo: te acompañamos a recorrer el camino completo.
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <button
-                  type="button"
-                  onClick={onGoToDiagnostic}
-                  className="inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#1B2E2A] px-6 py-3.5 text-sm font-bold tracking-wide text-white transition-colors duration-150 hover:bg-[#26413b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B2E2A] whitespace-nowrap shrink-0"
-                >
-                  <span>QUIERO DESARROLLAR MI PROYECTO</span>
-                  <ArrowRight className="h-4 w-4 text-[#FFDF00]" aria-hidden="true" />
-                </button>
+              <p className="mt-4 max-w-xl text-sm font-bold leading-snug text-[#1B2E2A] sm:text-base">
+                ¿Prefieres certificarte y avanzar con los que saben o prefieres aventurarte con
+                inexpertos?
+              </p>
 
-                <button
-                  type="button"
-                  onClick={onGoToMethodology}
-                  className="inline-flex min-h-12 cursor-pointer items-center justify-center rounded-lg border border-[#1B2E2A]/25 bg-white px-5 py-3.5 text-sm font-semibold text-[#1B2E2A] transition-colors duration-150 hover:border-[#1B2E2A] hover:bg-[#F6F8F7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B2E2A] whitespace-nowrap shrink-0"
-                >
-                  CONOCE CÓMO FUNCIONA
-                </button>
+              <div className="mt-7 flex flex-col gap-3">
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+                  <button
+                    type="button"
+                    onClick={onGoToDiagnostic}
+                    className="inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#1B2E2A] px-6 py-3.5 text-sm font-bold tracking-wide text-white transition-colors duration-150 hover:bg-[#26413b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B2E2A] whitespace-nowrap shrink-0"
+                  >
+                    <span>QUIERO DESARROLLAR MI PROYECTO</span>
+                    <ArrowRight className="h-4 w-4 text-[#FFDF00]" aria-hidden="true" />
+                  </button>
+
+                  <a
+                    href="https://wa.me/5217152553209?text=Hola%2C%20quiero%20inscribirme%20al%20EC0076"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#79C42B] px-5 py-3.5 text-sm font-bold text-[#1B2E2A] transition-colors duration-150 hover:bg-[#8ad43c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B2E2A] whitespace-nowrap shrink-0"
+                  >
+                    <span>Sí, ya lo quiero: inscribirme ahora</span>
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                </div>
+
+                <div>
+                  <button
+                    type="button"
+                    onClick={onGoToMethodology}
+                    className="inline-flex min-h-11 cursor-pointer items-center justify-center rounded-lg border border-[#1B2E2A]/25 bg-white px-5 py-2.5 text-sm font-semibold text-[#1B2E2A] transition-colors duration-150 hover:border-[#1B2E2A] hover:bg-[#F6F8F7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B2E2A] whitespace-nowrap shrink-0"
+                  >
+                    CONOCE CÓMO FUNCIONA
+                  </button>
+                </div>
               </div>
             </div>
 

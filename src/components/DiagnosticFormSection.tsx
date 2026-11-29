@@ -455,6 +455,26 @@ export function DiagnosticFormSection({
             </form>
           )}
         </div>
+
+        <div className="mt-6 flex flex-col items-center justify-between gap-4 rounded-xl border border-[#1B2E2A]/12 bg-[#F6F8F7] px-6 py-5 sm:flex-row">
+          <div className="text-center sm:text-left">
+            <p className="text-sm font-bold text-[#1B2E2A]">
+              ¿Ya estás decidido a dar el primer gran paso con el EC0076?
+            </p>
+            <p className="mt-0.5 text-xs text-[#1B2E2A]/75">
+              ¿Prefieres certificarte y avanzar con los que saben o prefieres aventurarte con
+              inexpertos?
+            </p>
+          </div>
+          <a
+            href="https://wa.me/5217152553209?text=Hola%2C%20quiero%20inscribirme%20al%20EC0076"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-lg bg-[#79C42B] px-5 py-2.5 text-sm font-bold text-[#1B2E2A] transition-colors hover:bg-[#8ad43c] whitespace-nowrap"
+          >
+            Sí, ya lo quiero: inscribirme ahora
+          </a>
+        </div>
       </div>
     </section>
   );

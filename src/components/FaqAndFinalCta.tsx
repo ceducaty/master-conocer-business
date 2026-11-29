@@ -65,15 +65,29 @@ export function FaqAndFinalCta({ onGoToDiagnostic }: FaqAndFinalCtaProps) {
             Identifica qué tienes, qué necesitas y cuál podría ser tu siguiente paso para
             desarrollar tu proyecto empresarial relacionado con CONOCER.
           </p>
-          <div className="mt-8">
+          <p className="mx-auto mt-4 max-w-2xl text-sm font-semibold text-[#FFDF00] sm:text-base">
+            ¿Prefieres certificarte y avanzar con los que saben o prefieres aventurarte con
+            inexpertos?
+          </p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <button
               type="button"
               onClick={onGoToDiagnostic}
-              className="inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#79C42B] px-7 py-3.5 text-sm font-bold tracking-wide text-[#1B2E2A] transition-colors hover:bg-[#8ad43c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFDF00] whitespace-nowrap"
+              className="inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-lg bg-white px-7 py-3.5 text-sm font-bold tracking-wide text-[#1B2E2A] transition-colors hover:bg-[#F6F8F7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFDF00] whitespace-nowrap"
             >
               <span>QUIERO COMENZAR</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </button>
+
+            <a
+              href="https://wa.me/5217152553209?text=Hola%2C%20quiero%20inscribirme%20al%20EC0076"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#79C42B] px-7 py-3.5 text-sm font-bold text-[#1B2E2A] transition-colors hover:bg-[#8ad43c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFDF00] whitespace-nowrap"
+            >
+              <span>Sí, ya lo quiero: inscribirme ahora</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
