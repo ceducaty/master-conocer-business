@@ -24,7 +24,7 @@ export function Footer({ onOpenLegalModal }: FooterProps) {
             </div>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-[#1B2E2A]/80">
               <strong className="font-semibold text-[#1B2E2A]">CEDUCATY</strong> · Proyecto
-              MASTER CONOCER BUSINESS. Orientación empresarial y tecnológica para estructurar
+              MULTIPLICATE. Orientación empresarial y tecnológica para estructurar
               proyectos vinculados al Sistema Nacional de Competencias.
             </p>
           </div>
@@ -115,7 +115,7 @@ export function Footer({ onOpenLegalModal }: FooterProps) {
             decisiones de las instancias competentes del Sistema Nacional de Competencias.
           </p>
           <p className="mt-3 text-xs text-[#1B2E2A]/55">
-            © {new Date().getFullYear()} CEDUCATY · MASTER CONOCER BUSINESS. Todos los derechos
+            © {new Date().getFullYear()} CEDUCATY · MULTIPLICATE. Todos los derechos
             reservados.
           </p>
         </div>

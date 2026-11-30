@@ -22,9 +22,9 @@ export function LegalModal({ type, onClose, onGoToDiagnostic }: LegalModalProps)
 
   const contentMap: Record<LegalModalType, { title: string; paragraphs: string[] }> = {
     about: {
-      title: 'Acerca del proyecto MASTER CONOCER BUSINESS',
+      title: 'Acerca del proyecto MULTIPLICATE',
       paragraphs: [
-        'MASTER CONOCER BUSINESS es una iniciativa de CEDUCATY orientada a proporcionar una metodología estructurada y asistencia guiada por inteligencia artificial para quienes desean organizar un proyecto empresarial vinculado al Sistema Nacional de Competencias.',
+        'MULTIPLICATE es una iniciativa de CEDUCATY orientada a proporcionar una metodología estructurada y asistencia guiada por inteligencia artificial para quienes desean organizar un proyecto empresarial vinculado al Sistema Nacional de Competencias.',
         'Este portal tiene fines exclusivamente informativos y de diagnóstico inicial. No constituye un curso grabado ni en vivo, ni sustituye las atribuciones normativas de las instancias competentes.',
       ],
     },

@@ -7,8 +7,9 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'Rutas', href: '#rutas' },
+  { label: 'MULTIPLICATE', href: '#pagos' },
   { label: 'Estándares', href: '#estandares' },
+  { label: 'Rutas', href: '#rutas' },
   { label: 'Metodología', href: '#metodologia' },
   { label: 'Soluciones', href: '#soluciones' },
   { label: 'Preguntas', href: '#preguntas' },
@@ -23,7 +24,7 @@ export function Navbar({ onNavigateToSection }: NavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#1B2E2A]/10 bg-white/95 backdrop-blur-sm">
+    <header className="sticky top-7 z-40 border-b border-[#1B2E2A]/10 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
         {/* Zone 1: Official CEDUCATY logo (unedited, un-recolored) */}
         <a
@@ -33,7 +34,7 @@ export function Navbar({ onNavigateToSection }: NavbarProps) {
             handleLinkClick('inicio');
           }}
           className="flex shrink-0 items-center bg-white py-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1B2E2A]"
-          aria-label="CEDUCATY – MASTER CONOCER BUSINESS Inicio"
+          aria-label="CEDUCATY – MULTIPLICATE Inicio"
         >
           <img
             src={BRAND_ASSETS.ceducatyLogo}

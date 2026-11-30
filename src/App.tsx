@@ -10,11 +10,16 @@ import { AudienceAndSolutions } from './components/AudienceAndSolutions';
 import { DiagnosticFormSection } from './components/DiagnosticFormSection';
 import { FaqAndFinalCta } from './components/FaqAndFinalCta';
 import { Footer, type LegalModalType } from './components/Footer';
-import { HeroAndProblem } from './components/HeroAndProblem';
+import { HeroSection, ProblemSection } from './components/HeroAndProblem';
 import { LegalModal } from './components/LegalModal';
 import { MethodologyAndModules } from './components/MethodologyAndModules';
+import { MultiplicateAndPaymentsSection } from './components/MultiplicateAndPaymentsSection';
 import { Navbar } from './components/Navbar';
 import { RoutesAndStandards } from './components/RoutesAndStandards';
+import { StandardsSection } from './components/StandardsSection';
+import { TopProgressBar } from './components/TopProgressBar';
+import { VisitorCounterSection } from './components/VisitorCounterSection';
+import { WelcomeConfetti } from './components/WelcomeConfetti';
 import type {
   ExperienceLevelOption,
   LeadRecord,
@@ -47,7 +52,7 @@ export default function App() {
   useEffect(() => {
     const robotsMeta = document.querySelector('meta[name="robots"]');
     if (isAdminRoute) {
-      document.title = 'Administración | MASTER CONOCER BUSINESS – CEDUCATY';
+      document.title = 'Administración | MULTIPLICATE – CEDUCATY';
       if (robotsMeta) {
         robotsMeta.setAttribute('content', 'noindex, nofollow');
       } else {
@@ -57,7 +62,7 @@ export default function App() {
         document.head.appendChild(meta);
       }
     } else {
-      document.title = 'MASTER CONOCER BUSINESS | CEDUCATY – Proyecto Empresarial CONOCER';
+      document.title = 'MULTIPLICATE | CEDUCATY – Proyecto Empresarial CONOCER';
       if (robotsMeta) {
         robotsMeta.setAttribute('content', 'index, follow');
       }
@@ -93,13 +98,18 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white text-[#1B2E2A]">
+      <WelcomeConfetti />
+      <TopProgressBar />
       <Navbar onNavigateToSection={scrollToSection} />
 
       <main>
-        <HeroAndProblem
-          onGoToDiagnostic={() => scrollToSection('diagnostico')}
-          onGoToMethodology={() => scrollToSection('metodologia')}
-        />
+        <HeroSection />
+
+        <StandardsSection />
+
+        <MultiplicateAndPaymentsSection />
+
+        <ProblemSection onGoToDiagnostic={() => scrollToSection('diagnostico')} />
 
         <RoutesAndStandards
           onSelectRouteForDiagnostic={handleSelectRouteForDiagnostic}
@@ -122,6 +132,8 @@ export default function App() {
         />
 
         <FaqAndFinalCta onGoToDiagnostic={() => scrollToSection('diagnostico')} />
+
+        <VisitorCounterSection />
       </main>
 
       <Footer onOpenLegalModal={setLegalModal} />

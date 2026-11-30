@@ -99,7 +99,7 @@ export function MethodologyAndModules() {
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#1B2E2A]/75">
               Estos doce módulos describen las áreas prácticas de implementación empresarial que
-              abarca la metodología MASTER CONOCER BUSINESS para estructurar tu proyecto de principio
+              abarca la metodología MULTIPLICATE para estructurar tu proyecto de principio
               a fin.
             </p>
           </div>

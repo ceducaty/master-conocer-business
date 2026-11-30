@@ -369,7 +369,7 @@ export const CEDUCATY_SOLUTIONS = [
     letter: 'C',
     title: 'Sistema de implementación asistido por IA',
     description:
-      'MASTER CONOCER BUSINESS es nuestra metodología digital de implementación empresarial asistida por inteligencia artificial para organizar paso a paso cada fase del proyecto.',
+      'MULTIPLICATE es nuestra metodología digital de implementación empresarial asistida por inteligencia artificial para organizar paso a paso cada fase del proyecto.',
     ctaLabel: 'CONOCE EL PROYECTO',
     type: 'scroll' as const,
     href: '#metodologia',

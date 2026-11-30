@@ -56,7 +56,7 @@ export function AiAndChecklist({ onGoToDiagnostic }: AiAndChecklistProps) {
                 No necesitas resolver todo por tu cuenta
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#1B2E2A]/75">
-                El proyecto MASTER CONOCER BUSINESS contempla asistencia guiada con inteligencia
+                El proyecto MULTIPLICATE contempla asistencia guiada con inteligencia
                 artificial para acompañarte en la organización operativa y documental de tu negocio:
               </p>
 
