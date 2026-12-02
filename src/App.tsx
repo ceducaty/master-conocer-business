@@ -13,13 +13,13 @@ import { Footer, type LegalModalType } from './components/Footer';
 import { HeroSection, ProblemSection } from './components/HeroAndProblem';
 import { LegalModal } from './components/LegalModal';
 import { MethodologyAndModules } from './components/MethodologyAndModules';
-import { MultiplicateAndPaymentsSection } from './components/MultiplicateAndPaymentsSection';
 import { Navbar } from './components/Navbar';
 import { RoutesAndStandards } from './components/RoutesAndStandards';
 import { StandardsSection } from './components/StandardsSection';
 import { TopProgressBar } from './components/TopProgressBar';
 import { VisitorCounterSection } from './components/VisitorCounterSection';
 import { WelcomeConfetti } from './components/WelcomeConfetti';
+import { WhatWeBuildSection } from './components/WhatWeBuildSection';
 import type {
   ExperienceLevelOption,
   LeadRecord,
@@ -103,11 +103,12 @@ export default function App() {
       <Navbar onNavigateToSection={scrollToSection} />
 
       <main>
-        <HeroSection />
+        <HeroSection
+          onGoToDiagnostic={() => scrollToSection('diagnostico')}
+          onGoToHowItWorks={() => scrollToSection('metodologia')}
+        />
 
         <StandardsSection />
-
-        <MultiplicateAndPaymentsSection />
 
         <ProblemSection onGoToDiagnostic={() => scrollToSection('diagnostico')} />
 
@@ -123,6 +124,8 @@ export default function App() {
           onSelectProfile={handleSelectProfile}
           onNavigateToSection={scrollToSection}
         />
+
+        <WhatWeBuildSection />
 
         <DiagnosticFormSection
           presetProjectType={presetProjectType}

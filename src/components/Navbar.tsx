@@ -7,9 +7,8 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'MULTIPLICATE', href: '#pagos' },
-  { label: 'Estándares', href: '#estandares' },
   { label: 'Rutas', href: '#rutas' },
+  { label: 'Estándares', href: '#estandares' },
   { label: 'Metodología', href: '#metodologia' },
   { label: 'Soluciones', href: '#soluciones' },
   { label: 'Preguntas', href: '#preguntas' },
