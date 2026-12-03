@@ -103,10 +103,7 @@ export default function App() {
       <Navbar onNavigateToSection={scrollToSection} />
 
       <main>
-        <HeroSection
-          onGoToDiagnostic={() => scrollToSection('diagnostico')}
-          onGoToHowItWorks={() => scrollToSection('metodologia')}
-        />
+        <HeroSection />
 
         <StandardsSection />
 
